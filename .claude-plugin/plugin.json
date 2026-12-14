@@ -1,5 +1,5 @@
 {
-  "name": "fastio-secure-data-layer",
+  "name": "fast-io",
   "displayName": "Fastio - Secure Data Layer",
   "version": "3.3.0",
   "description": "Fastio workspaces for agents and the people they work with: files, shares, comments, metadata and AI search through the Fastio MCP server, plus the agent guide as a skill.",
@@ -10,7 +10,7 @@
   "homepage": "https://fast.io",
   "privacyPolicyUrl": "https://fast.io/privacy/",
   "license": "MIT",
-  "repository": "https://github.com/MediaFire/fastio-skills",
+  "repository": "https://github.com/VEngTech/fastio-skills",
   "keywords": ["fastio", "files", "storage", "workspaces", "sharing", "mcp"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
